@@ -269,8 +269,8 @@ html{overflow-anchor:none}
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 24px;
-    padding: clamp(14px, 2.2vw, 24px) var(--edge);
+    gap: 18px;
+    padding: clamp(7px, 0.9vw, 11px) var(--edge);
     position: fixed;
     top: 0;
     inset-inline: 0;
@@ -285,11 +285,11 @@ html{overflow-anchor:none}
     color: #080808;
   }
   .s-nav a, .s-nav button { color: inherit; white-space: nowrap; position: relative; }
-  .s-nav > .s-mono { text-transform: none; font-size: 19px; font-weight: 700; }
-  .s-nav-links { display: flex; align-items: center; gap: clamp(20px, 2.8vw, 40px); margin-inline-start: auto; }
-  .s-nav-links a, .s-nav button { font-family: var(--mono); font-size: 16px; font-weight: 600; letter-spacing: .14em; line-height: 1.35; text-transform: uppercase; }
+  .s-nav > .s-mono { text-transform: none; font-size: 16px; font-weight: 700; }
+  .s-nav-links { display: flex; align-items: center; gap: clamp(16px, 2.2vw, 30px); margin-inline-start: auto; }
+  .s-nav-links a, .s-nav button { font-family: var(--mono); font-size: 14px; font-weight: 600; letter-spacing: .14em; line-height: 1.35; text-transform: uppercase; }
   .s-nav-links a, .lang-switch { opacity: .7; transition: opacity .26s; background: none; border: 0; padding: 0; }
-  .lang-switch { font-size: 16px; font-weight: 700; letter-spacing: 0.05em; transition: opacity .26s; background: none; border: 0; padding: 0; cursor: pointer; display: inline-block; }
+  .lang-switch { font-size: 14px; font-weight: 700; letter-spacing: 0.05em; transition: opacity .26s; background: none; border: 0; padding: 0; cursor: pointer; display: inline-block; }
   .lang-switch[lang="ar"] { font-family: var(--arabic); letter-spacing: 0; }
   .s-nav a:focus-visible, .s-nav button:focus-visible, .s-btn:focus-visible, .s-switch .mode-label:focus-visible { outline: 2px solid var(--acc); outline-offset: 4px; }
   .s-nav, .s-nav * { pointer-events: auto; }
@@ -558,9 +558,9 @@ html{overflow-anchor:none}
   html[dir="rtl"] .s-work-meta h3 { line-height: 1.15; }
   /* ---- Mobile composition ---- */
   @media (max-width: 860px) {
-    .s-nav-links a, .s-nav button, .lang-switch { font-size: 15px; }
-    .s-nav > .s-mono { font-size: 17px; }
-    .s-nav-links a, .s-nav button, .lang-switch { padding-block: 14px; }
+    .s-nav-links a, .s-nav button, .lang-switch { font-size: 13px; }
+    .s-nav > .s-mono { font-size: 15px; }
+    .s-nav-links a, .s-nav button, .lang-switch { padding-block: 9px; }
     .s-hero-inner { max-width: 100%; padding-block-end: clamp(86px, 12vh, 110px); }
     .s-hero-title { font-size: clamp(29px, 8.2vw, 44px); line-height: 1.08; }
     html[dir="rtl"] .s-hero-title { line-height: 1.18; }
@@ -1083,8 +1083,8 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}
   .s-hero-tag .s-hero-what{font-size:14px!important}
   .s-nav{gap:8px!important;padding-inline:10px!important}
   .s-nav-links{gap:8px!important}
-  .s-nav-links a,.s-nav button,.lang-switch{font-size:13px!important;letter-spacing:.04em!important;padding-inline:4px!important;padding-block:14px!important}
-  .s-nav>.s-mono{font-size:16px!important;min-height:44px;display:inline-flex;align-items:center}
+  .s-nav-links a,.s-nav button,.lang-switch{font-size:12px!important;letter-spacing:.04em!important;padding-inline:4px!important;padding-block:9px!important}
+  .s-nav>.s-mono{font-size:15px!important;min-height:36px;display:inline-flex;align-items:center}
 }
 </style>
 </body>
